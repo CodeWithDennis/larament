@@ -7,13 +7,13 @@
         "dev": "vite"
     },
     "devDependencies": {
-        "@tailwindcss/vite": "^4.3.4",
-        "@types/node": "^26.6.6",
-        "axios": "^1.21.0",
-        "concurrently": "^10.0.6",
-        "laravel-vite-plugin": "^3.2.0",
-        "tailwindcss": "^4.3.4",
-        "tsx": "^4.23.15",
-        "vite": "^8.3.5"
+        "@tailwindcss/vite": "^4.3.5",
+        "@types/node": "^26.6.12",
+        "axios": "^1.23.0",
+        "concurrently": "^10.1.0",
+        "laravel-vite-plugin": "^3.2.2",
+        "tailwindcss": "^4.3.5",
+        "tsx": "^4.23.18",
+        "vite": "^8.4.6"
     }
 }
